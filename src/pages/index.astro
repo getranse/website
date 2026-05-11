@@ -1,0 +1,208 @@
+---
+import "../styles/global.css";
+
+const title = "Ranse — Open-source email support inbox";
+const description =
+	"A Cloudflare-native, open-source email support inbox. Deploy your own in one click. Apache-2.0.";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content={description} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://getranse.com" />
+		<meta name="twitter:card" content="summary_large_image" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+			rel="stylesheet"
+		/>
+
+		<title>{title}</title>
+	</head>
+	<body
+		class="min-h-dvh bg-ink-50 font-sans text-ink-900 antialiased selection:bg-ink-900 selection:text-ink-50"
+	>
+		<header class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+			<a href="/" class="flex items-center gap-2 text-sm font-semibold tracking-tight">
+				<span
+					class="inline-block size-2 rounded-full bg-orange-500"
+					aria-hidden="true"></span>
+				Ranse
+			</a>
+			<nav class="hidden items-center gap-7 text-sm text-ink-600 md:flex">
+				<a href="#features" class="hover:text-ink-900">Features</a>
+				<a href="#deploy" class="hover:text-ink-900">Deploy</a>
+				<a href="https://github.com/getranse/ranse" class="hover:text-ink-900">GitHub</a>
+			</nav>
+			<a
+				href="https://github.com/getranse/ranse"
+				class="rounded-md bg-ink-900 px-3.5 py-1.5 text-sm font-medium text-ink-50 transition hover:bg-ink-700"
+			>
+				Get started
+			</a>
+		</header>
+
+		<main class="mx-auto max-w-6xl px-6">
+			<section class="py-24 sm:py-32 lg:py-40">
+				<div class="mx-auto max-w-3xl text-center">
+					<span
+						class="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-3 py-1 text-xs font-medium text-ink-600"
+					>
+						<span class="size-1.5 rounded-full bg-orange-500"></span>
+						Open-source · Apache-2.0
+					</span>
+					<h1
+						class="mt-6 text-5xl font-semibold tracking-tight text-balance text-ink-950 sm:text-6xl lg:text-7xl"
+					>
+						Email support, on
+						<span
+							class="bg-gradient-to-r from-orange-500 to-orange-700 bg-clip-text text-transparent"
+							>your</span
+						> Cloudflare.
+					</h1>
+					<p
+						class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-balance text-ink-600"
+					>
+						A self-hosted shared inbox for support teams. Runs entirely on Workers,
+						D1 and R2. One-click deploy, zero servers, no per-seat pricing.
+					</p>
+					<div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+						<a
+							href="#deploy"
+							class="inline-flex items-center justify-center gap-2 rounded-md bg-ink-900 px-5 py-2.5 text-sm font-medium text-ink-50 transition hover:bg-ink-700"
+						>
+							Deploy to Cloudflare
+							<svg viewBox="0 0 20 20" fill="currentColor" class="size-4">
+								<path
+									fill-rule="evenodd"
+									d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z"
+									clip-rule="evenodd"></path>
+							</svg>
+						</a>
+						<a
+							href="https://github.com/getranse/ranse"
+							class="inline-flex items-center justify-center gap-2 rounded-md border border-ink-200 bg-white px-5 py-2.5 text-sm font-medium text-ink-900 transition hover:border-ink-300 hover:bg-ink-100"
+						>
+							<svg viewBox="0 0 24 24" fill="currentColor" class="size-4">
+								<path
+									d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.07 0 0 .97-.31 3.18 1.18A11 11 0 0 1 12 6.8a11 11 0 0 1 2.89.39c2.21-1.49 3.18-1.18 3.18-1.18.62 1.6.23 2.78.11 3.07.73.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.78 1.04.78 2.1v3.11c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z"></path>
+							</svg>
+							Star on GitHub
+						</a>
+					</div>
+				</div>
+
+				<div class="mx-auto mt-16 max-w-4xl">
+					<div
+						class="rounded-xl border border-ink-200 bg-ink-950 p-1 shadow-2xl shadow-ink-900/5"
+					>
+						<div class="flex items-center gap-1.5 px-3 py-2">
+							<span class="size-2.5 rounded-full bg-ink-700"></span>
+							<span class="size-2.5 rounded-full bg-ink-700"></span>
+							<span class="size-2.5 rounded-full bg-ink-700"></span>
+						</div>
+						<pre
+							class="overflow-x-auto rounded-lg bg-ink-900/40 p-6 font-mono text-sm leading-relaxed text-ink-100"><span class="text-ink-400">$</span> bun create ranse@latest my-inbox
+<span class="text-ink-400">$</span> cd my-inbox
+<span class="text-ink-400">$</span> bun run deploy
+
+<span class="text-orange-400">✔</span> Deployed to https://my-inbox.workers.dev
+<span class="text-orange-400">✔</span> Email routing wired up
+<span class="text-orange-400">✔</span> Inbox ready in 38s</pre>
+					</div>
+				</div>
+			</section>
+
+			<section id="features" class="border-t border-ink-200 py-24 sm:py-32">
+				<div class="mx-auto max-w-2xl text-center">
+					<p class="text-sm font-medium text-orange-600">Why Ranse</p>
+					<h2 class="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+						Built for teams who'd rather own their inbox.
+					</h2>
+				</div>
+				<div class="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+					{
+						[
+							{
+								title: "Cloudflare-native",
+								body: "Workers, D1, R2, Email Routing. No servers, no Kubernetes, no surprise bills.",
+							},
+							{
+								title: "Yours to fork",
+								body: "Apache-2.0. Read the code, change the code, ship the code.",
+							},
+							{
+								title: "No per-seat tax",
+								body: "Add your whole team. Pricing scales with traffic, not headcount.",
+							},
+							{
+								title: "Shared inbox",
+								body: "Assignments, internal notes, threads, statuses — what you expect from a support tool.",
+							},
+							{
+								title: "Bring your own AI",
+								body: "OpenAI-compatible. Use Workers AI, Anthropic, OpenAI — whatever your data policy allows.",
+							},
+							{
+								title: "One-click deploy",
+								body: "Fork the repo, click Deploy on Cloudflare, point your DNS. Done.",
+							},
+						].map((f) => (
+							<div class="rounded-lg border border-ink-200 bg-white p-6">
+								<h3 class="text-base font-semibold text-ink-950">{f.title}</h3>
+								<p class="mt-2 text-sm leading-relaxed text-ink-600">{f.body}</p>
+							</div>
+						))
+					}
+				</div>
+			</section>
+
+			<section id="deploy" class="border-t border-ink-200 py-24 sm:py-32">
+				<div class="mx-auto max-w-2xl text-center">
+					<h2 class="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+						Spin up your own in under a minute.
+					</h2>
+					<p class="mt-4 text-ink-600">
+						Bring a Cloudflare account, a domain, and an API key. We'll do the rest.
+					</p>
+					<div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+						<a
+							href="https://deploy.workers.cloudflare.com/?url=https://github.com/getranse/ranse"
+							class="inline-flex items-center justify-center gap-2 rounded-md bg-ink-900 px-5 py-2.5 text-sm font-medium text-ink-50 transition hover:bg-ink-700"
+						>
+							Deploy to Cloudflare
+						</a>
+						<a
+							href="https://github.com/getranse/ranse"
+							class="inline-flex items-center justify-center gap-2 rounded-md border border-ink-200 bg-white px-5 py-2.5 text-sm font-medium text-ink-900 transition hover:border-ink-300 hover:bg-ink-100"
+						>
+							Read the source
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="border-t border-ink-200">
+			<div
+				class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-6 py-8 text-sm text-ink-500 sm:flex-row"
+			>
+				<p>© {new Date().getFullYear()} Ranse · Apache-2.0</p>
+				<div class="flex items-center gap-5">
+					<a href="https://github.com/getranse/ranse" class="hover:text-ink-900">GitHub</a>
+					<a href="https://getranse.com" class="hover:text-ink-900">getranse.com</a>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
