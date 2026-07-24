@@ -14,6 +14,8 @@ scripts.
 
 1. **Static output only.** Do not add an SSR adapter, server endpoints, or client-side data
    fetching.
+2. **≤ 100 lines per file.** Split pages into components under `src/components/` before
+   hitting the limit. (`index.astro` predates the rule — shrink it, don't grow it.)
 2. **Conventional Commits** (`type(scope): subject`), one focused change per commit.
 3. **No AI authorship.** Never add Claude, Copilot, or any AI tool as a commit author or
    `Co-Authored-By` trailer.
